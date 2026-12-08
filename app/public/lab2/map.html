@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Карта порталів — Portalverse</title>
+  <link rel="stylesheet" href="./static.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <h1>PORTAL<span>VERSE</span></h1>
+    <p>Інтерактивна карта секторів</p>
+    <nav>
+      <a href="/">← Сайт</a><a href="./index.html">Таблиця</a><a href="./form.html">Форма</a><a href="./lists.html">Списки</a><a
+        href="./map.html" aria-current="page">Карта</a>
+    </nav>
+  </header>
+  <main>
+    <section class="panel">
+      <h2>Карта міжвимірних порталів</h2>
+      <p>
+        Натисніть на одну з областей зображення, щоб перейти до відповідного
+        ресурсу.
+      </p>
+      <div class="map-frame">
+        <img src="./portal-map.svg" alt="Схематична карта трьох порталів" usemap="#portal-map" width="900"
+          height="420" />
+        <map name="portal-map"><area shape="rect" coords="35,80,270,340" href="./index.html" alt="Реєстр вимірів"
+            title="Реєстр вимірів" /><area shape="rect" coords="330,80,565,340" href="./form.html"
+            alt="Заявка на експедицію" title="Заявка на експедицію" /><area shape="rect" coords="625,80,865,340"
+            href="./lists.html" alt="Обладнання експедиції" title="Обладнання експедиції" /></map>
+      </div>
+      <p class="note">
+        Карта посилань реалізована елементами <code>img</code>,
+        <code>map</code> та <code>area</code>.
+      </p>
+    </section>
+  </main>
+  <footer>PORTALVERSE · Зображення з картою посилань</footer>
+</body>
+
+</html>

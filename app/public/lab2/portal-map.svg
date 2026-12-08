@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+ <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111c31"/><stop offset="1" stop-color="#263d57"/></linearGradient><radialGradient id="portal"><stop stop-color="#e8ffff"/><stop offset=".22" stop-color="#42bfdd"/><stop offset=".72" stop-color="#7652b8"/><stop offset="1" stop-color="#18253d"/></radialGradient></defs>
+ <rect width="900" height="420" rx="24" fill="url(#bg)"/><g fill="none" stroke="#42bfdd" stroke-opacity=".35" stroke-width="2"><path d="M0 210H900M450 0V420M0 80L900 340M0 340L900 80"/><circle cx="450" cy="210" r="185"/><circle cx="450" cy="210" r="135"/></g>
+ <g><circle cx="150" cy="210" r="100" fill="url(#portal)"/><circle cx="450" cy="210" r="100" fill="url(#portal)"/><circle cx="750" cy="210" r="100" fill="url(#portal)"/></g>
+ <g fill="#f7f2f7" font-family="Arial,sans-serif" text-anchor="middle"><text x="150" y="355" font-size="24" font-weight="bold">C-137</text><text x="450" y="355" font-size="24" font-weight="bold">EXPEDITION</text><text x="750" y="355" font-size="24" font-weight="bold">EQUIPMENT</text><text x="450" y="42" fill="#42bfdd" font-size="18" letter-spacing="6">PORTALVERSE MAP</text></g>
+</svg>

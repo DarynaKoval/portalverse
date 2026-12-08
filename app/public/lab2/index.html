@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portalverse — Статична лабораторна</title>
+  <link rel="stylesheet" href="./static.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <h1>PORTAL<span>VERSE</span></h1>
+    <p>Статичний архів мультивсесвіту</p>
+    <nav aria-label="Навігація лабораторної">
+      <a href="/">← Сайт</a><a href="./index.html" aria-current="page">Таблиця</a>
+      <a href="./form.html">Форма</a>
+      <a href="./lists.html">Списки</a>
+      <a href="./map.html">Карта</a>
+    </nav>
+    <a class="start-button" href="./lists.html">▶ Start exploring</a>
+  </header>
+  <main>
+    <section class="panel">
+      <h2>Реєстр вимірів</h2>
+      <p>Офіційний реєстр вимірів, у яких уже побували мандрівники Portalverse.</p>
+      <div class="table-scroll">
+        <table>
+          <caption>
+            Зареєстровані виміри
+          </caption>
+          <thead>
+            <tr>
+              <th>Код</th>
+              <th>Назва</th>
+              <th>Клас</th>
+              <th>Статус</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>C-137</td>
+              <td>Основний вимір</td>
+              <td>Центральний</td>
+              <td><span class="status active">Активний</span></td>
+            </tr>
+            <tr>
+              <td>J-19ζ</td>
+              <td>Цитадель Ріків</td>
+              <td>Міський</td>
+              <td><span class="status">Досліджено</span></td>
+            </tr>
+            <tr>
+              <td>Прайм</td>
+              <td>Світ паразитів</td>
+              <td>Небезпечний</td>
+              <td><span class="status danger">Ізольовано</span></td>
+            </tr>
+            <tr>
+              <td>Кроненберг</td>
+              <td>Альтернативна Земля</td>
+              <td>Аномальний</td>
+              <td><span class="status danger">Закрито</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">
+        Статус вимірів оновлюється після кожної експедиції.
+      </p>
+    </section>
+    <section class="panel two-column">
+      <div class="clearfix">
+        <h2>Про проєкт</h2>
+        <img class="float-right" src="https://rickandmortyapi.com/api/character/avatar/2.jpeg" alt="Морті Сміт" />
+        <p>
+          Portalverse — навчальний каталог персонажів, епізодів і локацій
+          всесвіту Rick and Morty.
+        </p>
+        <img class="small-image" src="https://rickandmortyapi.com/api/character/avatar/5.jpeg" alt="Джеррі Сміт" />
+      </div>
+      <div>
+        <h2>Інші сторінки</h2>
+        <ul>
+          <li><a href="./form.html">Форма зв'язку</a></li>
+          <li><a href="./lists.html">Списки експедиції</a></li>
+          <li><a href="./map.html">Карта порталів</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer>PORTALVERSE · HTML + CSS · Лабораторна робота №2</footer>
+</body>
+
+</html>

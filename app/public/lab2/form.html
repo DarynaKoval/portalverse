@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Форма — Portalverse</title>
+  <link rel="stylesheet" href="./static.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <h1>PORTAL<span>VERSE</span></h1>
+    <p>Реєстрація експедиції</p>
+    <nav>
+      <a href="/">← Сайт</a><a href="./index.html">Таблиця</a><a href="./form.html" aria-current="page">Форма</a><a
+        href="./lists.html">Списки</a><a href="./map.html">Карта</a>
+    </nav>
+  </header>
+  <main>
+    <section class="panel form-panel">
+      <h2>Запит на подорож</h2>
+      <img class="float-left" src="https://rickandmortyapi.com/api/character/avatar/3.jpeg" alt="Саммер Сміт" />
+      <p>Заповніть форму, щоб подати заявку на міжвимірну експедицію.</p>
+      <form action="#" method="get" novalidate>
+        <label for="traveler">Ім'я мандрівника</label><input id="traveler" name="traveler" type="text"
+          placeholder="Rick" required />
+        <label for="email">Електронна пошта</label><input id="email" name="email" type="email"
+          placeholder="rick@example.com" required />
+        <span id="email-error" class="field-error" aria-live="polite"></span>
+        <label for="dimension">Бажаний вимір</label><select id="dimension" name="dimension">
+          <option value="c137">C-137</option>
+          <option value="citadel">Цитадель Ріків</option>
+          <option value="unknown">Невідомий вимір</option>
+        </select>
+        <button type="button" id="open-portal" class="portal-button">Відкрити портал</button>
+        <p id="portal-output" class="portal-output" aria-live="polite"></p>
+        <fieldset>
+          <legend>Мета експедиції</legend>
+          <label class="choice"><input type="radio" name="purpose" value="research" checked />
+            Дослідження</label><label class="choice"><input type="radio" name="purpose" value="rescue" /> Рятувальна
+            місія</label><label class="choice"><input type="radio" name="purpose" value="tourism" />
+            Туризм</label>
+        </fieldset>
+        <label class="choice consent"><input type="checkbox" name="consent" required /> Погоджуюся з
+          правилами безпеки порталу</label>
+        <label for="details">Додаткова інформація</label><textarea id="details" name="details" rows="4"
+          placeholder="Опишіть план подорожі..."></textarea>
+        <button type="submit">Надіслати заявку</button>
+        <p id="form-message" class="form-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer>PORTALVERSE · HTML + CSS + JavaScript · Лабораторні роботи №2–3</footer>
+  <script src="./script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,50 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id       Int      @id @default(autoincrement())
+  name     String   @unique
+  password String
+  isAdmin  Boolean  @default(false)
+  avatar   Bytes?
+  fanArts  FanArt[]
+  comments EpisodeComment[]
+  ratings  EpisodeRating[]
+}
+
+model FanArt {
+  id     Int    @id @default(autoincrement())
+  name   String
+  art    Bytes
+  userId Int
+  user   User   @relation(fields: [userId], references: [id])
+}
+
+// A comment that a user wrote under an episode (episodeId = id in Rick and Morty API)
+model EpisodeComment {
+  id        Int      @id @default(autoincrement())
+  episodeId Int
+  text      String
+  createdAt DateTime @default(now())
+  userId    Int
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([episodeId])
+}
+
+// One rating (1-5 stars) per user per episode
+model EpisodeRating {
+  userId    Int
+  episodeId Int
+  value     Int
+  user      User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([userId, episodeId])
+  @@index([episodeId])
+}

@@ -1,0 +1,432 @@
+/* Universal selector */
+* {
+  box-sizing: border-box;
+}
+
+/* Type selectors and grouped selectors */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #0e131f;
+  color: #f7f2f7;
+  font:
+    16px/1.65 Arial,
+    Helvetica,
+    sans-serif;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+a {
+  color: #42bfdd;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Class selector */
+.site-header {
+  padding: 28px max(5vw, 20px) 20px;
+  background: #151f31;
+  border-bottom: 2px solid #084b83;
+}
+
+.site-header h1 {
+  margin: 0;
+  letter-spacing: 0.12em;
+  font-size: 30px;
+}
+
+.site-header h1 span {
+  color: #42bfdd;
+}
+
+.site-header p {
+  color: #aab8ca;
+  margin: 4px 0 18px;
+}
+
+.site-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.site-header nav a {
+  padding: 7px 13px;
+  border: 1px solid #34516e;
+  border-radius: 4px;
+}
+
+/* Attribute selector and pseudo-class */
+.site-header nav a[aria-current="page"],
+.site-header nav a:hover {
+  color: #0e131f;
+  background: #42bfdd;
+}
+
+main {
+  width: min(1050px, 90%);
+  margin: 34px auto;
+}
+
+.panel {
+  margin: 0 0 24px;
+  padding: 28px;
+  background: #151f31;
+  border: 1px solid #2a4561;
+  border-radius: 8px;
+  box-shadow: 0 12px 30px #0003;
+}
+
+.panel h2 {
+  color: #42bfdd;
+}
+
+/* ID selector */
+#traveler {
+  border-color: #42bfdd;
+}
+
+/* Descendant, child, adjacent sibling, and general sibling selectors */
+.panel p a {
+  font-weight: bold;
+}
+
+.panel>h2 {
+  letter-spacing: 0.04em;
+}
+
+h2+p {
+  color: #b7c5d5;
+}
+
+h2~ul {
+  padding-left: 24px;
+}
+
+/* Table and structural pseudo-classes */
+.table-scroll {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+caption {
+  padding: 12px;
+  color: #ff66b3;
+  text-align: left;
+  font-weight: bold;
+}
+
+th,
+td {
+  padding: 13px 15px;
+  border-bottom: 1px solid #30445b;
+}
+
+thead {
+  background: #084b83;
+}
+
+tbody tr:nth-child(even) {
+  background: #1b2b40;
+}
+
+tbody tr:hover {
+  background: #263d57;
+}
+
+.status {
+  color: #ffcf8a;
+}
+
+.status.active {
+  color: #42bfdd;
+}
+
+.status.danger {
+  color: #ff66b3;
+}
+
+.note {
+  margin: 16px 0 0;
+  color: #91a2b8;
+  font-size: 13px;
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+
+/* Float layout */
+.float-image {
+  float: left;
+  width: 150px;
+  height: 150px;
+  margin: 0 22px 14px 0;
+  border: 3px solid #42bfdd;
+  border-radius: 8px;
+}
+
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.gear-list li:nth-child(odd) {
+  color: #42bfdd;
+}
+
+/* Form selectors, pseudo-elements, and :not() */
+.form-panel {
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+form>label:not(.choice) {
+  margin-top: 10px;
+  color: #42bfdd;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  color: #f7f2f7;
+  background: #0e131f;
+  border: 1px solid #3c526b;
+  border-radius: 4px;
+  font: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #42bfdd;
+  outline-offset: 1px;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #718198;
+}
+
+fieldset {
+  margin: 14px 0;
+  padding: 14px;
+  border: 1px solid #3c526b;
+}
+
+legend {
+  color: #42bfdd;
+}
+
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.choice input {
+  width: auto;
+  accent-color: #42bfdd;
+}
+
+.consent {
+  margin: 8px 0;
+}
+
+button {
+  width: fit-content;
+  padding: 12px 20px;
+  color: #0e131f;
+  background: #42bfdd;
+  border: 0;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff66b3;
+}
+
+/* Image map */
+.map-frame {
+  overflow-x: auto;
+}
+
+.map-frame img {
+  display: block;
+  width: 100%;
+  min-width: 650px;
+  height: auto;
+  border: 1px solid #34516e;
+  border-radius: 8px;
+}
+
+footer {
+  padding: 24px;
+  color: #91a2b8;
+  background: #151f31;
+  text-align: center;
+  font-size: 13px;
+}
+
+/* Pseudo-element selector */
+footer::before {
+  content: "✦ ";
+  color: #42bfdd;
+}
+
+@media (max-width: 650px) {
+  .two-column {
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+    padding: 20px;
+  }
+
+  .site-header h1 {
+    font-size: 24px;
+  }
+}
+
+/* Лабораторна 2: ще два плаваючі елементи і зображення */
+.float-right {
+  float: right;
+  width: 140px;
+  margin: 0 0 12px 16px;
+}
+
+.float-left {
+  float: left;
+  width: 140px;
+  margin: 0 16px 12px 0;
+}
+
+.small-image {
+  display: block;
+  width: 120px;
+  margin-top: 12px;
+}
+
+/* Лабораторна 3: повідомлення, які показує script.js */
+.form-message.success {
+  color: #97ce4c;
+}
+
+.form-message.error,
+.field-error {
+  color: #ff66b3;
+}
+
+/* ---------- Лабораторна 2: CSS-анімації ---------- */
+
+/* Кнопка «Start exploring»: постійно м'яко світиться, при наведенні
+   пульсує швидше й піднімається, при натисканні — «стрибок у портал» */
+.start-button {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 12px 22px;
+  color: #0e131f;
+  background: #97ce4c;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  animation: glow 2.4s ease-in-out infinite;
+  transition: transform 0.2s;
+}
+
+.start-button:hover {
+  color: #0e131f;
+  transform: translateY(-3px);
+  animation-duration: 0.8s;
+}
+
+.start-button:active {
+  animation: portal-jump 0.35s ease-in;
+}
+
+/* Посилання на головну (index.html) у меню: при наведенні «тремтить», як портал */
+.site-header nav a[href="./index.html"]:hover {
+  animation: wobble 0.5s ease-in-out;
+}
+
+/* Лабораторна 3 (додатково): кнопка й повідомлення порталу */
+.portal-button {
+  justify-self: start;
+  background: #97ce4c;
+}
+
+.portal-output {
+  min-height: 1.4em;
+  margin: 0;
+  font-weight: bold;
+}
+
+.portal-output:not(:empty) {
+  animation: fade-in 0.4s ease-out;
+}
+
+.portal-green { color: #97ce4c; }
+.portal-blue { color: #42bfdd; }
+.portal-pink { color: #ff66b3; }
+
+@keyframes glow {
+  0%, 100% { box-shadow: 0 0 0 0 #97ce4c66; }
+  50% { box-shadow: 0 0 18px 6px #97ce4c99; }
+}
+
+@keyframes portal-jump {
+  0% { transform: scale(1); }
+  50% { transform: scale(0.85) rotate(-4deg); filter: brightness(1.6); }
+  100% { transform: scale(1); }
+}
+
+@keyframes wobble {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-4deg) scale(1.05); }
+  75% { transform: rotate(4deg) scale(1.05); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(6px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .start-button,
+  .start-button:hover,
+  .start-button:active,
+  .site-header nav a[href="./index.html"]:hover,
+  .portal-output:not(:empty) {
+    animation: none;
+  }
+}
